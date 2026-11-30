@@ -3,539 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:Cinema 🇺🇸 Regal Bella Bottega
 X-WR-CALNAME:Cinema 🇺🇸 Regal Bella Bottega
-LAST-MODIFIED:20261129T170120Z
-BEGIN:VEVENT
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DTSTART;TZID=America/Los_Angeles:20261129T145000
-DTEND;TZID=America/Los_Angeles:20261129T175500
-DTSTAMP:20261129T225000Z
-UID:201754
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Estimated start: 15:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DTSTART;TZID=America/Los_Angeles:20261129T185000
-DTEND;TZID=America/Los_Angeles:20261129T215500
-DTSTAMP:20261130T025000Z
-UID:201755
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Estimated start: 19:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DTSTART;TZID=America/Los_Angeles:20261129T202000
-DTEND;TZID=America/Los_Angeles:20261129T232500
-DTSTAMP:20261130T042000Z
-UID:202808
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 8\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Estimated start: 20:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261129T105000
-DTEND;TZID=America/Los_Angeles:20261129T130000
-DTSTAMP:20261129T185000Z
-UID:201789
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 11:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261129T134000
-DTEND;TZID=America/Los_Angeles:20261129T155000
-DTSTAMP:20261129T214000Z
-UID:201790
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 14:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261129T183000
-DTEND;TZID=America/Los_Angeles:20261129T204000
-DTSTAMP:20261130T023000Z
-UID:201060
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 3\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 18:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261129T195000
-DTEND;TZID=America/Los_Angeles:20261129T220000
-DTSTAMP:20261130T035000Z
-UID:201792
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 20:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261129T211000
-DTEND;TZID=America/Los_Angeles:20261129T232000
-DTSTAMP:20261130T051000Z
-UID:201062
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 3\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 21:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261129T100000
-DTEND;TZID=America/Los_Angeles:20261129T121500
-DTSTAMP:20261129T180000Z
-UID:201069
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 10:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261129T103000
-DTEND;TZID=America/Los_Angeles:20261129T124500
-DTSTAMP:20261129T183000Z
-UID:201066
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 4\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 10:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261129T132000
-DTEND;TZID=America/Los_Angeles:20261129T153500
-DTSTAMP:20261129T212000Z
-UID:201065
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 4\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 13:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed (3D)
-DTSTART;TZID=America/Los_Angeles:20261129T154000
-DTEND;TZID=America/Los_Angeles:20261129T175500
-DTSTAMP:20261129T234000Z
-UID:202740
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 16:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261129T163000
-DTEND;TZID=America/Los_Angeles:20261129T184500
-DTSTAMP:20261130T003000Z
-UID:201064
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 4\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 16:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261129T193000
-DTEND;TZID=America/Los_Angeles:20261129T214500
-DTSTAMP:20261130T033000Z
-UID:201063
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 4\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 19:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hershey
-DTSTART;TZID=America/Los_Angeles:20261129T101500
-DTEND;TZID=America/Los_Angeles:20261129T123000
-DTSTAMP:20261129T181500Z
-UID:202809
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 9\n\nBased on the life of M
- ilton Hershey\, founder of the iconic Hershey chocolate company. \n \nMilt
- on's grit and determination to conquer the world of candy-making propel hi
- m from bankruptcy to monumental success\, and the love of his life\, Kitty
- \, helps him buil\n\nEstimated start: 10:40
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hershey
-DTSTART;TZID=America/Los_Angeles:20261129T130000
-DTEND;TZID=America/Los_Angeles:20261129T151500
-DTSTAMP:20261129T210000Z
-UID:202816
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 9\n\nBased on the life of M
- ilton Hershey\, founder of the iconic Hershey chocolate company. \n \nMilt
- on's grit and determination to conquer the world of candy-making propel hi
- m from bankruptcy to monumental success\, and the love of his life\, Kitty
- \, helps him buil\n\nEstimated start: 13:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hershey
-DTSTART;TZID=America/Los_Angeles:20261129T154500
-DTEND;TZID=America/Los_Angeles:20261129T180000
-DTSTAMP:20261129T234500Z
-UID:202819
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 9\n\nBased on the life of M
- ilton Hershey\, founder of the iconic Hershey chocolate company. \n \nMilt
- on's grit and determination to conquer the world of candy-making propel hi
- m from bankruptcy to monumental success\, and the love of his life\, Kitty
- \, helps him buil\n\nEstimated start: 16:10
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky
-DTSTART;TZID=America/Los_Angeles:20261129T101000
-DTEND;TZID=America/Los_Angeles:20261129T124500
-DTSTAMP:20261129T181000Z
-UID:202806
-DESCRIPTION:Duration: 128 mins (2h08m)\nScreen 7\n\nI PLAY ROCKY is an ele
- ctrifying true story about an unknown actor with an unshakable belief that
-  he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Tol
- d "no" at every turn\, Sylvester Stallone bets everything on himself\, hol
- ding the line\n\nEstimated start: 10:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky
-DTSTART;TZID=America/Los_Angeles:20261129T133000
-DTEND;TZID=America/Los_Angeles:20261129T160500
-DTSTAMP:20261129T213000Z
-UID:202805
-DESCRIPTION:Duration: 128 mins (2h08m)\nScreen 7\n\nI PLAY ROCKY is an ele
- ctrifying true story about an unknown actor with an unshakable belief that
-  he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Tol
- d "no" at every turn\, Sylvester Stallone bets everything on himself\, hol
- ding the line\n\nEstimated start: 13:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky
-DTSTART;TZID=America/Los_Angeles:20261129T170000
-DTEND;TZID=America/Los_Angeles:20261129T193500
-DTSTAMP:20261130T010000Z
-UID:202804
-DESCRIPTION:Duration: 128 mins (2h08m)\nScreen 7\n\nI PLAY ROCKY is an ele
- ctrifying true story about an unknown actor with an unshakable belief that
-  he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Tol
- d "no" at every turn\, Sylvester Stallone bets everything on himself\, hol
- ding the line\n\nEstimated start: 17:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ebenezer
-DTSTART;TZID=America/Los_Angeles:20261129T102000
-DTEND;TZID=America/Los_Angeles:20261129T124000
-DTSTAMP:20261129T182000Z
-UID:202812
-DESCRIPTION:Duration: 115 mins (1h55m)\nScreen 11\n\nThis November\, Johnn
- y Depp is Ebenezer Scrooge. The name you know\, the story you don't. From 
- Ti West\, EBENEZER also stars Rupert Grint\, Andrea Riseborough\, Sam Claf
- lin\, Daisy Ridley\, Arthur Conti\, Ellie Bamber\, Henry Lloyd-Hughes\, Ch
- arlie Murphy\, with Tra\n\nEstimated start: 10:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ebenezer
-DTSTART;TZID=America/Los_Angeles:20261129T131000
-DTEND;TZID=America/Los_Angeles:20261129T153000
-DTSTAMP:20261129T211000Z
-UID:202811
-DESCRIPTION:Duration: 115 mins (1h55m)\nScreen 11\n\nThis November\, Johnn
- y Depp is Ebenezer Scrooge. The name you know\, the story you don't. From 
- Ti West\, EBENEZER also stars Rupert Grint\, Andrea Riseborough\, Sam Claf
- lin\, Daisy Ridley\, Arthur Conti\, Ellie Bamber\, Henry Lloyd-Hughes\, Ch
- arlie Murphy\, with Tra\n\nEstimated start: 13:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261129T104000
-DTEND;TZID=America/Los_Angeles:20261129T131000
-DTSTAMP:20261129T184000Z
-UID:202810
-DESCRIPTION:Duration: 122 mins (2h02m)\nScreen 10\n\nA hard-partying New Y
- ork City club promoter sees his whirlwind lifestyle upended by the arrival
-  of the 10-year-old son he never knew he had.\n\nEstimated start: 11:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261129T140000
-DTEND;TZID=America/Los_Angeles:20261129T163000
-DTSTAMP:20261129T220000Z
-UID:202817
-DESCRIPTION:Duration: 122 mins (2h02m)\nScreen 10\n\nA hard-partying New Y
- ork City club promoter sees his whirlwind lifestyle upended by the arrival
-  of the 10-year-old son he never knew he had.\n\nEstimated start: 14:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261129T172000
-DTEND;TZID=America/Los_Angeles:20261129T195000
-DTSTAMP:20261130T012000Z
-UID:202813
-DESCRIPTION:Duration: 122 mins (2h02m)\nScreen 10\n\nA hard-partying New Y
- ork City club promoter sees his whirlwind lifestyle upended by the arrival
-  of the 10-year-old son he never knew he had.\n\nEstimated start: 17:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261129T204000
-DTEND;TZID=America/Los_Angeles:20261129T231000
-DTSTAMP:20261130T044000Z
-UID:202820
-DESCRIPTION:Duration: 122 mins (2h02m)\nScreen 10\n\nA hard-partying New Y
- ork City club promoter sees his whirlwind lifestyle upended by the arrival
-  of the 10-year-old son he never knew he had.\n\nEstimated start: 21:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:You Can See Everything
-DTSTART;TZID=America/Los_Angeles:20261129T192000
-DTEND;TZID=America/Los_Angeles:20261129T224000
-DTSTAMP:20261130T032000Z
-UID:202815
-DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 11\n\nThirty-four days befo
- re she's sent to prison\, notorious Silicon Valley founder Elizabeth Holme
- s invites a skeptical film crew to document her every move. What begins as
-  an intimate portrait of an enigmatic felon becomes a mind-bending three-y
- ear journey i\n\nEstimated start: 19:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ramayana
-DTSTART;TZID=America/Los_Angeles:20261129T184000
-DTEND;TZID=America/Los_Angeles:20261129T222000
-DTSTAMP:20261130T024000Z
-UID:202814
-DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 9\n\nBased on the celebrate
- d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
- gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
-  immortal king driven by vengeance\; and the prophecy that binds their \nf
- ates together. It\n\nSubtitled.\n\nEstimated start: 19:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hunger Games Sunrise Reaping (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261129T110000
-DTEND;TZID=America/Los_Angeles:20261129T140500
-DTSTAMP:20261129T190000Z
-UID:201753
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Subtitled.\n\nEstimated start: 11:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hunger Games Sunrise Reaping (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261129T164000
-DTEND;TZID=America/Los_Angeles:20261129T194500
-DTSTAMP:20261130T004000Z
-UID:202807
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 8\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Subtitled.\n\nEstimated start: 17:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:How the Grinch Stole Christmas (2000)
-DTSTART;TZID=America/Los_Angeles:20261129T111000
-DTEND;TZID=America/Los_Angeles:20261129T132000
-DTSTAMP:20261129T191000Z
-UID:202557
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nOn the outskirts of Wh
- oville\, there lives a green\, revenge-seeking Grinch who plans on ruining
-  the Christmas holiday for all of the citizens of the town.\n\nEstimated s
- tart: 11:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:How the Grinch Stole Christmas (2000)
-DTSTART;TZID=America/Los_Angeles:20261129T135000
-DTEND;TZID=America/Los_Angeles:20261129T160000
-DTSTAMP:20261129T215000Z
-UID:202558
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nOn the outskirts of Wh
- oville\, there lives a green\, revenge-seeking Grinch who plans on ruining
-  the Christmas holiday for all of the citizens of the town.\n\nEstimated s
- tart: 14:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yeh Prem Mol Liya
-DTSTART;TZID=America/Los_Angeles:20261129T113000
-DTEND;TZID=America/Los_Angeles:20261129T150000
-DTSTAMP:20261129T193000Z
-UID:202280
-DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 5\n\nA small-town boy chasi
- ng big dreams in Mumbai turns tradition on its head when he moves into his
-  wife's home along with his entire family - forcing two clashing household
- s to learn what true love\, respect actually is. Yeh Prem Mol Liya is set 
- to release i\n\nSubtitled.\n\nEstimated start: 11:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yeh Prem Mol Liya
-DTSTART;TZID=America/Los_Angeles:20261129T152000
-DTEND;TZID=America/Los_Angeles:20261129T185000
-DTSTAMP:20261129T232000Z
-UID:202279
-DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 5\n\nA small-town boy chasi
- ng big dreams in Mumbai turns tradition on its head when he moves into his
-  wife's home along with his entire family - forcing two clashing household
- s to learn what true love\, respect actually is. Yeh Prem Mol Liya is set 
- to release i\n\nSubtitled.\n\nEstimated start: 15:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yeh Prem Mol Liya
-DTSTART;TZID=America/Los_Angeles:20261129T191000
-DTEND;TZID=America/Los_Angeles:20261129T224000
-DTSTAMP:20261130T031000Z
-UID:202278
-DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 5\n\nA small-town boy chasi
- ng big dreams in Mumbai turns tradition on its head when he moves into his
-  wife's home along with his entire family - forcing two clashing household
- s to learn what true love\, respect actually is. Yeh Prem Mol Liya is set 
- to release i\n\nSubtitled.\n\nEstimated start: 19:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENE Repeat
-DTSTART;TZID=America/Los_Angeles:20261129T115000
-DTEND;TZID=America/Los_Angeles:20261129T151500
-DTSTAMP:20261129T195000Z
-UID:202800
-DESCRIPTION:Duration: 178 mins (2h58m)\nScreen 2\n\nVivek and his friends 
- reunite years after their Goa misadventure for a new journey. As they navi
- gate life challenges\, impulsive plans\, and unexpected escapades\, chaos 
- ensues once again.\n\nSubtitled.\n\nEstimated start: 12:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENE Repeat
-DTSTART;TZID=America/Los_Angeles:20261129T155000
-DTEND;TZID=America/Los_Angeles:20261129T191500
-DTSTAMP:20261129T235000Z
-UID:202801
-DESCRIPTION:Duration: 178 mins (2h58m)\nScreen 2\n\nVivek and his friends 
- reunite years after their Goa misadventure for a new journey. As they navi
- gate life challenges\, impulsive plans\, and unexpected escapades\, chaos 
- ensues once again.\n\nSubtitled.\n\nEstimated start: 16:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENE Repeat
-DTSTART;TZID=America/Los_Angeles:20261129T194000
-DTEND;TZID=America/Los_Angeles:20261129T230500
-DTSTAMP:20261130T034000Z
-UID:202802
-DESCRIPTION:Duration: 178 mins (2h58m)\nScreen 2\n\nVivek and his friends 
- reunite years after their Goa misadventure for a new journey. As they navi
- gate life challenges\, impulsive plans\, and unexpected escapades\, chaos 
- ensues once again.\n\nSubtitled.\n\nEstimated start: 20:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261129T125000
-DTEND;TZID=America/Los_Angeles:20261129T150500
-DTSTAMP:20261129T205000Z
-UID:201061
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nSubtitled.\n\nEstimated start: 13:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ebenezer (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261129T160000
-DTEND;TZID=America/Los_Angeles:20261129T182000
-DTSTAMP:20261130T000000Z
-UID:202818
-DESCRIPTION:Duration: 115 mins (1h55m)\nScreen 11\n\nA thrilling ghost sto
- ry set in Dickens' London\, following one man's supernatural journey to fa
- ce his past\, present and future as he fights for a second chance at redem
- ption.\n\nSubtitled.\n\nEstimated start: 16:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261129T162000
-DTEND;TZID=America/Los_Angeles:20261129T183000
-DTSTAMP:20261130T002000Z
-UID:201791
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nSubtitled.\n\nEstimated start: 16:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261129T201000
-DTEND;TZID=America/Los_Angeles:20261129T224500
-DTSTAMP:20261130T041000Z
-UID:202803
-DESCRIPTION:Duration: 128 mins (2h08m)\nScreen 7\n\nI PLAY ROCKY is an ele
- ctrifying true story about an unknown actor with an unshakable belief that
-  he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Tol
- d "no" at every turn\, Sylvester Stallone bets everything on himself\, hol
- ding the line\n\nSubtitled.\n\nEstimated start: 20:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
+LAST-MODIFIED:20261130T165706Z
 BEGIN:VEVENT
 SUMMARY:The Hunger Games: Sunrise on the Reaping
 DTSTART;TZID=America/Los_Angeles:20261130T121000
@@ -586,6 +54,18 @@ DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
  e the events of The Hunger Games\, starting on the morning of the reaping 
  of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
  Estimated start: 19:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Monday Mystery Movie - 11/30
+DTSTART;TZID=America/Los_Angeles:20261130T190000
+DTEND;TZID=America/Los_Angeles:20261130T213500
+DTSTAMP:20261201T030000Z
+UID:202258
+DESCRIPTION:Duration: 126 mins (2h06m)\nScreen 8\n\nShhh! Be the first to 
+ see this NEW movie before its official release date for only $5... We just
+  can't tell you the title! The next Monday Mystery Movie at Regal is on No
+ vember 30th!\n\nEstimated start: 19:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -929,18 +409,6 @@ DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 4\n\nIn Walt Disney Animati
  d unconventional teenage girl named Billie discovers secret magical abilit
  ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
  t of suburbia a\n\nSubtitled.\n\nEstimated start: 15:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Monday Mystery Movie - 11/30
-DTSTART;TZID=America/Los_Angeles:20261130T190000
-DTEND;TZID=America/Los_Angeles:20261130T213500
-DTSTAMP:20261201T030000Z
-UID:202258
-DESCRIPTION:Duration: 126 mins (2h06m)\nScreen 8\n\nShhh! Be the first to 
- see this NEW movie before its official release date for only $5... We just
-  can't tell you the title! The next Monday Mystery Movie at Regal is on No
- vember 30th!\n\nEstimated start: 19:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -3894,10 +3362,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday Mystery Movie - 12/14
 DTSTART;TZID=America/Los_Angeles:20261214T190000
-DTEND;TZID=America/Los_Angeles:20261214T214000
+DTEND;TZID=America/Los_Angeles:20261214T215000
 DTSTAMP:20261215T030000Z
 UID:202872
-DESCRIPTION:Duration: 131 mins (2h11m)\nScreen 6\n\nShhh! Be the first to 
+DESCRIPTION:Duration: 141 mins (2h21m)\nScreen 6\n\nShhh! Be the first to 
  see this NEW movie before its official release date for only $5... We just
   can't tell you the title! The next Monday Mystery Movie at Regal is on De
  cember 14th!\n\nEstimated start: 19:25
@@ -7532,6 +7000,16 @@ DESCRIPTION:Duration: 141 mins (2h21m)\nScreen 4\n\nSoprano Lise Davidsen
  e Tommaso as Cavaradossi and baritone Quinn Kelsey as Scarpia in the accla
  imed 2024 Met performance of David McVicar's thrilling production. Yannick
   Nézet-Ségui\n\nNo passes.\n\nEstimated start: 13:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Royal Ballet: Swan Lake (2027)
+DTSTART;TZID=America/Los_Angeles:20270519T190000
+DTEND;TZID=America/Los_Angeles:20270519T225000
+DTSTAMP:20270520T020000Z
+UID:201187
+DESCRIPTION:Duration: 205 mins (3h25m)\nScreen 4\n\n\n\nNo passes.\n\nEsti
+ mated start: 19:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 END:VCALENDAR
