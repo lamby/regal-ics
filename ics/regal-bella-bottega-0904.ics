@@ -3,414 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:Cinema 🇺🇸 Regal Bella Bottega
 X-WR-CALNAME:Cinema 🇺🇸 Regal Bella Bottega
-LAST-MODIFIED:20261130T165706Z
-BEGIN:VEVENT
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DTSTART;TZID=America/Los_Angeles:20261130T121000
-DTEND;TZID=America/Los_Angeles:20261130T151500
-DTSTAMP:20261130T201000Z
-UID:201757
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Estimated start: 12:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DTSTART;TZID=America/Los_Angeles:20261130T141000
-DTEND;TZID=America/Los_Angeles:20261130T171500
-DTSTAMP:20261130T221000Z
-UID:202821
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 8\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Estimated start: 14:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DTSTART;TZID=America/Los_Angeles:20261130T155000
-DTEND;TZID=America/Los_Angeles:20261130T185500
-DTSTAMP:20261130T235000Z
-UID:201758
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Estimated start: 16:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DTSTART;TZID=America/Los_Angeles:20261130T192000
-DTEND;TZID=America/Los_Angeles:20261130T222500
-DTSTAMP:20261201T032000Z
-UID:201759
-DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
- ise on the Reaping will revisit the world of Panem twenty-four years befor
- e the events of The Hunger Games\, starting on the morning of the reaping 
- of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
- Estimated start: 19:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Monday Mystery Movie - 11/30
-DTSTART;TZID=America/Los_Angeles:20261130T190000
-DTEND;TZID=America/Los_Angeles:20261130T213500
-DTSTAMP:20261201T030000Z
-UID:202258
-DESCRIPTION:Duration: 126 mins (2h06m)\nScreen 8\n\nShhh! Be the first to 
- see this NEW movie before its official release date for only $5... We just
-  can't tell you the title! The next Monday Mystery Movie at Regal is on No
- vember 30th!\n\nEstimated start: 19:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261130T145000
-DTEND;TZID=America/Los_Angeles:20261130T170000
-DTSTAMP:20261130T225000Z
-UID:202747
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 15:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261130T173000
-DTEND;TZID=America/Los_Angeles:20261130T194000
-DTSTAMP:20261201T013000Z
-UID:202253
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 17:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261130T184500
-DTEND;TZID=America/Los_Angeles:20261130T205500
-DTSTAMP:20261201T024500Z
-UID:201073
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 4\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 19:10
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law
-DTSTART;TZID=America/Los_Angeles:20261130T201000
-DTEND;TZID=America/Los_Angeles:20261130T222000
-DTSTAMP:20261201T041000Z
-UID:201796
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nEstimated start: 20:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261130T120000
-DTEND;TZID=America/Los_Angeles:20261130T141500
-DTSTAMP:20261130T200000Z
-UID:201071
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 12:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261130T123000
-DTEND;TZID=America/Los_Angeles:20261130T144500
-DTSTAMP:20261130T203000Z
-UID:201075
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 4\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 12:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed (3D)
-DTSTART;TZID=America/Los_Angeles:20261130T144000
-DTEND;TZID=America/Los_Angeles:20261130T165500
-DTSTAMP:20261130T224000Z
-UID:202741
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 15:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261130T172000
-DTEND;TZID=America/Los_Angeles:20261130T193500
-DTSTAMP:20261201T012000Z
-UID:201070
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 17:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261130T200000
-DTEND;TZID=America/Los_Angeles:20261130T221500
-DTSTAMP:20261201T040000Z
-UID:201072
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nEstimated start: 20:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hershey
-DTSTART;TZID=America/Los_Angeles:20261130T124000
-DTEND;TZID=America/Los_Angeles:20261130T145500
-DTSTAMP:20261130T204000Z
-UID:202834
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 9\n\nBased on the life of M
- ilton Hershey\, founder of the iconic Hershey chocolate company. \n \nMilt
- on's grit and determination to conquer the world of candy-making propel hi
- m from bankruptcy to monumental success\, and the love of his life\, Kitty
- \, helps him buil\n\nEstimated start: 13:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky
-DTSTART;TZID=America/Los_Angeles:20261130T131000
-DTEND;TZID=America/Los_Angeles:20261130T154500
-DTSTAMP:20261130T211000Z
-UID:202824
-DESCRIPTION:Duration: 128 mins (2h08m)\nScreen 7\n\nI PLAY ROCKY is an ele
- ctrifying true story about an unknown actor with an unshakable belief that
-  he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Tol
- d "no" at every turn\, Sylvester Stallone bets everything on himself\, hol
- ding the line\n\nEstimated start: 13:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky
-DTSTART;TZID=America/Los_Angeles:20261130T164000
-DTEND;TZID=America/Los_Angeles:20261130T191500
-DTSTAMP:20261201T004000Z
-UID:202825
-DESCRIPTION:Duration: 128 mins (2h08m)\nScreen 7\n\nI PLAY ROCKY is an ele
- ctrifying true story about an unknown actor with an unshakable belief that
-  he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Tol
- d "no" at every turn\, Sylvester Stallone bets everything on himself\, hol
- ding the line\n\nEstimated start: 17:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky
-DTSTART;TZID=America/Los_Angeles:20261130T195000
-DTEND;TZID=America/Los_Angeles:20261130T222500
-DTSTAMP:20261201T035000Z
-UID:202826
-DESCRIPTION:Duration: 128 mins (2h08m)\nScreen 7\n\nI PLAY ROCKY is an ele
- ctrifying true story about an unknown actor with an unshakable belief that
-  he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Tol
- d "no" at every turn\, Sylvester Stallone bets everything on himself\, hol
- ding the line\n\nEstimated start: 20:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ebenezer
-DTSTART;TZID=America/Los_Angeles:20261130T160000
-DTEND;TZID=America/Los_Angeles:20261130T182000
-DTSTAMP:20261201T000000Z
-UID:202830
-DESCRIPTION:Duration: 115 mins (1h55m)\nScreen 11\n\nThis November\, Johnn
- y Depp is Ebenezer Scrooge. The name you know\, the story you don't. From 
- Ti West\, EBENEZER also stars Rupert Grint\, Andrea Riseborough\, Sam Claf
- lin\, Daisy Ridley\, Arthur Conti\, Ellie Bamber\, Henry Lloyd-Hughes\, Ch
- arlie Murphy\, with Tra\n\nEstimated start: 16:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261130T125000
-DTEND;TZID=America/Los_Angeles:20261130T152000
-DTSTAMP:20261130T205000Z
-UID:202827
-DESCRIPTION:Duration: 122 mins (2h02m)\nScreen 10\n\nA hard-partying New Y
- ork City club promoter sees his whirlwind lifestyle upended by the arrival
-  of the 10-year-old son he never knew he had.\n\nEstimated start: 13:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261130T161000
-DTEND;TZID=America/Los_Angeles:20261130T184000
-DTSTAMP:20261201T001000Z
-UID:202828
-DESCRIPTION:Duration: 122 mins (2h02m)\nScreen 10\n\nA hard-partying New Y
- ork City club promoter sees his whirlwind lifestyle upended by the arrival
-  of the 10-year-old son he never knew he had.\n\nEstimated start: 16:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261130T193000
-DTEND;TZID=America/Los_Angeles:20261130T220000
-DTSTAMP:20261201T033000Z
-UID:202829
-DESCRIPTION:Duration: 122 mins (2h02m)\nScreen 10\n\nA hard-partying New Y
- ork City club promoter sees his whirlwind lifestyle upended by the arrival
-  of the 10-year-old son he never knew he had.\n\nEstimated start: 19:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:You Can See Everything
-DTSTART;TZID=America/Los_Angeles:20261130T191000
-DTEND;TZID=America/Los_Angeles:20261130T223000
-DTSTAMP:20261201T031000Z
-UID:202831
-DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 11\n\nThirty-four days befo
- re she's sent to prison\, notorious Silicon Valley founder Elizabeth Holme
- s invites a skeptical film crew to document her every move. What begins as
-  an intimate portrait of an enigmatic felon becomes a mind-bending three-y
- ear journey i\n\nEstimated start: 19:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ramayana
-DTSTART;TZID=America/Los_Angeles:20261130T184000
-DTEND;TZID=America/Los_Angeles:20261130T222000
-DTSTAMP:20261201T024000Z
-UID:202832
-DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 9\n\nBased on the celebrate
- d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
- gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
-  immortal king driven by vengeance\; and the prophecy that binds their \nf
- ates together. It\n\nSubtitled.\n\nEstimated start: 19:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Focker-in-Law (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261130T120500
-DTEND;TZID=America/Los_Angeles:20261130T141500
-DTSTAMP:20261130T200500Z
-UID:201795
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 6\n\nThis November\, comedy
-  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
- ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
- n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
- ise.\n\nWritten and\n\nSubtitled.\n\nEstimated start: 12:30
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Klaus (2019)
-DTSTART;TZID=America/Los_Angeles:20261130T130000
-DTEND;TZID=America/Los_Angeles:20261130T150500
-DTSTAMP:20261130T210000Z
-UID:202559
-DESCRIPTION:Duration: 97 mins (1h37m)\nScreen 11\n\nWhen Jesper (Jason Sch
- wartzman) distinguishes himself as the postal academy's worst student\, he
-  is stationed on a frozen island above the Arctic Circle\, where the feudi
- ng locals hardly exchange words let alone letters. Jesper is about to give
-  up when he f\n\nEstimated start: 13:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Klaus (2019)
-DTSTART;TZID=America/Los_Angeles:20261130T154000
-DTEND;TZID=America/Los_Angeles:20261130T174500
-DTSTAMP:20261130T234000Z
-UID:202560
-DESCRIPTION:Duration: 97 mins (1h37m)\nScreen 9\n\nWhen Jesper (Jason Schw
- artzman) distinguishes himself as the postal academy's worst student\, he 
- is stationed on a frozen island above the Arctic Circle\, where the feudin
- g locals hardly exchange words let alone letters. Jesper is about to give 
- up when he f\n\nEstimated start: 16:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENE Repeat
-DTSTART;TZID=America/Los_Angeles:20261130T142000
-DTEND;TZID=America/Los_Angeles:20261130T174500
-DTSTAMP:20261130T222000Z
-UID:202822
-DESCRIPTION:Duration: 178 mins (2h58m)\nScreen 2\n\nVivek and his friends 
- reunite years after their Goa misadventure for a new journey. As they navi
- gate life challenges\, impulsive plans\, and unexpected escapades\, chaos 
- ensues once again.\n\nSubtitled.\n\nEstimated start: 14:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENE Repeat
-DTSTART;TZID=America/Los_Angeles:20261130T183000
-DTEND;TZID=America/Los_Angeles:20261130T215500
-DTSTAMP:20261201T023000Z
-UID:202823
-DESCRIPTION:Duration: 178 mins (2h58m)\nScreen 2\n\nVivek and his friends 
- reunite years after their Goa misadventure for a new journey. As they navi
- gate life challenges\, impulsive plans\, and unexpected escapades\, chaos 
- ensues once again.\n\nSubtitled.\n\nEstimated start: 18:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yeh Prem Mol Liya
-DTSTART;TZID=America/Los_Angeles:20261130T143000
-DTEND;TZID=America/Los_Angeles:20261130T180000
-DTSTAMP:20261130T223000Z
-UID:202290
-DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 5\n\nA small-town boy chasi
- ng big dreams in Mumbai turns tradition on its head when he moves into his
-  wife's home along with his entire family - forcing two clashing household
- s to learn what true love\, respect actually is. Yeh Prem Mol Liya is set 
- to release i\n\nSubtitled.\n\nEstimated start: 14:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yeh Prem Mol Liya
-DTSTART;TZID=America/Los_Angeles:20261130T185000
-DTEND;TZID=America/Los_Angeles:20261130T222000
-DTSTAMP:20261201T025000Z
-UID:202291
-DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 5\n\nA small-town boy chasi
- ng big dreams in Mumbai turns tradition on its head when he moves into his
-  wife's home along with his entire family - forcing two clashing household
- s to learn what true love\, respect actually is. Yeh Prem Mol Liya is set 
- to release i\n\nSubtitled.\n\nEstimated start: 19:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed (Subbed)
-DTSTART;TZID=America/Los_Angeles:20261130T153000
-DTEND;TZID=America/Los_Angeles:20261130T174500
-DTSTAMP:20261130T233000Z
-UID:201074
-DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 4\n\nIn Walt Disney Animati
- on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
- d unconventional teenage girl named Billie discovers secret magical abilit
- ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
- t of suburbia a\n\nSubtitled.\n\nEstimated start: 15:55
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
+LAST-MODIFIED:20261201T163606Z
 BEGIN:VEVENT
 SUMMARY:The Hunger Games: Sunrise on the Reaping
 DTSTART;TZID=America/Los_Angeles:20261201T141000
@@ -1439,9 +1032,9 @@ DTSTAMP:20261204T001000Z
 UID:202027
 DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 16:35
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 16:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1452,9 +1045,9 @@ DTSTAMP:20261204T030000Z
 UID:202028
 DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 19:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 19:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1465,9 +1058,373 @@ DTSTAMP:20261204T054500Z
 UID:202029
 DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 22:10
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 22:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261204T110000
+DTEND;TZID=America/Los_Angeles:20261204T140500
+DTSTAMP:20261204T190000Z
+UID:202882
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 11:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261204T143000
+DTEND;TZID=America/Los_Angeles:20261204T173500
+DTSTAMP:20261204T223000Z
+UID:202883
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 14:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261204T165000
+DTEND;TZID=America/Los_Angeles:20261204T195500
+DTSTAMP:20261205T005000Z
+UID:202888
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 10\n\nThe Hunger Games: Sun
+ rise on the Reaping will revisit the world of Panem twenty-four years befo
+ re the events of The Hunger Games\, starting on the morning of the reaping
+  of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n
+ \nEstimated start: 17:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261204T181000
+DTEND;TZID=America/Los_Angeles:20261204T211500
+DTSTAMP:20261205T021000Z
+UID:202884
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 18:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261204T214000
+DTEND;TZID=America/Los_Angeles:20261205T004500
+DTSTAMP:20261205T054000Z
+UID:202885
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 22:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261204T111000
+DTEND;TZID=America/Los_Angeles:20261204T132000
+DTSTAMP:20261204T191000Z
+UID:202900
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 11:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261204T134500
+DTEND;TZID=America/Los_Angeles:20261204T155500
+DTSTAMP:20261204T214500Z
+UID:202901
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 14:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261204T163000
+DTEND;TZID=America/Los_Angeles:20261204T184000
+DTSTAMP:20261205T003000Z
+UID:202902
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 16:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261204T191000
+DTEND;TZID=America/Los_Angeles:20261204T212000
+DTSTAMP:20261205T031000Z
+UID:202903
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 19:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261204T214500
+DTEND;TZID=America/Los_Angeles:20261204T235500
+DTSTAMP:20261205T054500Z
+UID:202904
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 22:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261204T112000
+DTEND;TZID=America/Los_Angeles:20261204T133500
+DTSTAMP:20261204T192000Z
+UID:202890
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 11:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261204T140000
+DTEND;TZID=America/Los_Angeles:20261204T161500
+DTSTAMP:20261204T220000Z
+UID:202891
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 14:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261204T164000
+DTEND;TZID=America/Los_Angeles:20261204T185500
+DTSTAMP:20261205T004000Z
+UID:202892
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 17:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261204T192000
+DTEND;TZID=America/Los_Angeles:20261204T213500
+DTSTAMP:20261205T032000Z
+UID:202893
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 19:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed (3D)
+DTSTART;TZID=America/Los_Angeles:20261204T220000
+DTEND;TZID=America/Los_Angeles:20261205T001500
+DTSTAMP:20261205T060000Z
+UID:202894
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 22:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261204T123000
+DTEND;TZID=America/Los_Angeles:20261204T155000
+DTSTAMP:20261204T203000Z
+UID:202897
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 11\n\nThirty-four days befo
+ re she's sent to prison\, notorious Silicon Valley founder Elizabeth Holme
+ s invites a skeptical film crew to document her every move. What begins as
+  an intimate portrait of an enigmatic felon becomes a mind-bending three-y
+ ear journey i\n\nEstimated start: 12:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261204T171000
+DTEND;TZID=America/Los_Angeles:20261204T203000
+DTSTAMP:20261205T011000Z
+UID:202905
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 8\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nEstimated start: 17:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramayana
+DTSTART;TZID=America/Los_Angeles:20261204T155000
+DTEND;TZID=America/Los_Angeles:20261204T193000
+DTSTAMP:20261204T235000Z
+UID:202895
+DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 4\n\nBased on the celebrate
+ d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
+ gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
+  immortal king driven by vengeance\; and the prophecy that binds their \nf
+ ates together. It\n\nSubtitled.\n\nEstimated start: 16:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261204T110500
+DTEND;TZID=America/Los_Angeles:20261204T132000
+DTSTAMP:20261204T190500Z
+UID:202034
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 11:30
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261204T135000
+DTEND;TZID=America/Los_Angeles:20261204T160500
+DTSTAMP:20261204T215000Z
+UID:202033
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 14:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261204T163500
+DTEND;TZID=America/Los_Angeles:20261204T185000
+DTSTAMP:20261205T003500Z
+UID:202031
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 17:00
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261204T192500
+DTEND;TZID=America/Los_Angeles:20261204T214000
+DTSTAMP:20261205T032500Z
+UID:202907
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 19:50
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261204T210000
+DTEND;TZID=America/Los_Angeles:20261204T231500
+DTSTAMP:20261205T050000Z
+UID:202906
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 8\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 21:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261204T221000
+DTEND;TZID=America/Los_Angeles:20261205T002500
+DTSTAMP:20261205T061000Z
+UID:202032
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 22:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261204T111500
+DTEND;TZID=America/Los_Angeles:20261204T141000
+DTSTAMP:20261204T191500Z
+UID:202879
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 11:40
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261204T145000
+DTEND;TZID=America/Los_Angeles:20261204T174500
+DTSTAMP:20261204T225000Z
+UID:202880
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 15:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261204T182000
+DTEND;TZID=America/Los_Angeles:20261204T211500
+DTSTAMP:20261205T022000Z
+UID:202886
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 18:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261204T215000
+DTEND;TZID=America/Los_Angeles:20261205T004500
+DTSTAMP:20261205T055000Z
+UID:202881
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 22:15
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1511,15 +1468,15 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Behemoth!
-DTSTART;TZID=America/Los_Angeles:20261204T210000
-DTEND;TZID=America/Los_Angeles:20261204T233500
-DTSTAMP:20261205T050000Z
+DTSTART;TZID=America/Los_Angeles:20261204T211000
+DTEND;TZID=America/Los_Angeles:20261204T234500
+DTSTAMP:20261205T051000Z
 UID:202005
 DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
  x Serian (Pedro Pascal)\, returns home to Los Angeles after 20 years on th
  e road.\n\nMusic\, which has been the constant\, all-consuming river of hi
  s life\, begins to carry Alex on an adventure that will change him forever
- .\n\nEstimated start: 21:25
+ .\n\nEstimated start: 21:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1548,28 +1505,15 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261204T124000
-DTEND;TZID=America/Los_Angeles:20261204T155000
-DTSTAMP:20261204T204000Z
+DTSTART;TZID=America/Los_Angeles:20261204T122000
+DTEND;TZID=America/Los_Angeles:20261204T153000
+DTSTAMP:20261204T202000Z
 UID:202590
 DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
  r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
  AR REST IN PEACE is a story of extraordinary courage on the battlefield an
  d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 13:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261204T162000
-DTEND;TZID=America/Los_Angeles:20261204T193000
-DTSTAMP:20261205T002000Z
-UID:202591
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 16:45
+ is one man's\n\nSubtitled.\n\nEstimated start: 12:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1586,6 +1530,32 @@ DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261204T125000
+DTEND;TZID=America/Los_Angeles:20261204T161000
+DTSTAMP:20261204T205000Z
+UID:202887
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 13:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261204T205000
+DTEND;TZID=America/Los_Angeles:20261205T001000
+DTSTAMP:20261205T045000Z
+UID:202889
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 21:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Eetha
 DTSTART;TZID=America/Los_Angeles:20261204T131000
 DTEND;TZID=America/Los_Angeles:20261204T161500
@@ -1599,14 +1569,14 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261204T165000
-DTEND;TZID=America/Los_Angeles:20261204T195500
-DTSTAMP:20261205T005000Z
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T200500
+DTSTAMP:20261205T010000Z
 UID:202569
 DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
  angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
  humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 17:15
+ tre artists.\n\nSubtitled.\n\nEstimated start: 17:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1622,55 +1592,263 @@ DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261204T132000
-DTEND;TZID=America/Los_Angeles:20261204T153500
-DTSTAMP:20261204T212000Z
-UID:202034
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
-  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 13:45
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261204T162000
+DTEND;TZID=America/Los_Angeles:20261204T195000
+DTSTAMP:20261205T002000Z
+UID:202898
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 16:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261204T161000
-DTEND;TZID=America/Los_Angeles:20261204T182500
-DTSTAMP:20261205T001000Z
-UID:202033
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
-  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 16:35
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261204T201500
+DTEND;TZID=America/Los_Angeles:20261204T234500
+DTSTAMP:20261205T041500Z
+UID:202899
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 20:40
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261204T190000
-DTEND;TZID=America/Los_Angeles:20261204T211500
-DTSTAMP:20261205T030000Z
-UID:202031
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
-  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 19:25
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T140500
+DTSTAMP:20261205T190000Z
+UID:202908
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 11:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261204T214500
-DTEND;TZID=America/Los_Angeles:20261205T000000
-DTSTAMP:20261205T054500Z
-UID:202032
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
-  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 22:10
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261205T143000
+DTEND;TZID=America/Los_Angeles:20261205T173500
+DTSTAMP:20261205T223000Z
+UID:202909
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 14:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261205T165000
+DTEND;TZID=America/Los_Angeles:20261205T195500
+DTSTAMP:20261206T005000Z
+UID:202913
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 10\n\nThe Hunger Games: Sun
+ rise on the Reaping will revisit the world of Panem twenty-four years befo
+ re the events of The Hunger Games\, starting on the morning of the reaping
+  of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n
+ \nEstimated start: 17:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261205T181000
+DTEND;TZID=America/Los_Angeles:20261205T211500
+DTSTAMP:20261206T021000Z
+UID:202910
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 18:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261205T214000
+DTEND;TZID=America/Los_Angeles:20261206T004500
+DTSTAMP:20261206T054000Z
+UID:202911
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 22:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261205T104000
+DTEND;TZID=America/Los_Angeles:20261205T125000
+DTSTAMP:20261205T184000Z
+UID:202920
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 11:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261205T162000
+DTEND;TZID=America/Los_Angeles:20261205T183000
+DTSTAMP:20261206T002000Z
+UID:202922
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 16:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261205T191000
+DTEND;TZID=America/Los_Angeles:20261205T212000
+DTSTAMP:20261206T031000Z
+UID:202923
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 19:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261205T214500
+DTEND;TZID=America/Los_Angeles:20261205T235500
+DTSTAMP:20261206T054500Z
+UID:202924
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 22:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261205T112000
+DTEND;TZID=America/Los_Angeles:20261205T133500
+DTSTAMP:20261205T192000Z
+UID:202915
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 11:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261205T140000
+DTEND;TZID=America/Los_Angeles:20261205T161500
+DTSTAMP:20261205T220000Z
+UID:202916
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 14:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261205T164000
+DTEND;TZID=America/Los_Angeles:20261205T185500
+DTSTAMP:20261206T004000Z
+UID:202918
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 17:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261205T192000
+DTEND;TZID=America/Los_Angeles:20261205T213500
+DTSTAMP:20261206T032000Z
+UID:202917
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 19:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed (3D)
+DTSTART;TZID=America/Los_Angeles:20261205T220000
+DTEND;TZID=America/Los_Angeles:20261206T001500
+DTSTAMP:20261206T060000Z
+UID:202919
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 22:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261205T091000
+DTEND;TZID=America/Los_Angeles:20261205T123000
+DTSTAMP:20261205T171000Z
+UID:202929
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 11\n\nThirty-four days befo
+ re she's sent to prison\, notorious Silicon Valley founder Elizabeth Holme
+ s invites a skeptical film crew to document her every move. What begins as
+  an intimate portrait of an enigmatic felon becomes a mind-bending three-y
+ ear journey i\n\nEstimated start: 9:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261205T151000
+DTEND;TZID=America/Los_Angeles:20261205T183000
+DTSTAMP:20261205T231000Z
+UID:202933
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 8\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nEstimated start: 15:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261205T193000
+DTEND;TZID=America/Los_Angeles:20261205T225000
+DTSTAMP:20261206T033000Z
+UID:202934
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 8\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nEstimated start: 19:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramayana
+DTSTART;TZID=America/Los_Angeles:20261205T163000
+DTEND;TZID=America/Los_Angeles:20261205T201000
+DTSTAMP:20261206T003000Z
+UID:202896
+DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 5\n\nBased on the celebrate
+ d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
+ gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
+  immortal king driven by vengeance\; and the prophecy that binds their \nf
+ ates together. It\n\nSubtitled.\n\nEstimated start: 16:55
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1740,39 +1918,15 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Behemoth!
-DTSTART;TZID=America/Los_Angeles:20261205T210000
-DTEND;TZID=America/Los_Angeles:20261205T233500
-DTSTAMP:20261206T050000Z
+DTSTART;TZID=America/Los_Angeles:20261205T211000
+DTEND;TZID=America/Los_Angeles:20261205T234500
+DTSTAMP:20261206T051000Z
 UID:202006
 DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
  x Serian (Pedro Pascal)\, returns home to Los Angeles after 20 years on th
  e road.\n\nMusic\, which has been the constant\, all-consuming river of hi
  s life\, begins to carry Alex on an adventure that will change him forever
- .\n\nEstimated start: 21:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:How the Grinch Stole Christmas (2000)
-DTSTART;TZID=America/Los_Angeles:20261205T091000
-DTEND;TZID=America/Los_Angeles:20261205T112000
-DTSTAMP:20261205T171000Z
-UID:202529
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nOn the outskirts of Wh
- oville\, there lives a green\, revenge-seeking Grinch who plans on ruining
-  the Christmas holiday for all of the citizens of the town.\n\nEstimated s
- tart: 9:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:How the Grinch Stole Christmas (2000)
-DTSTART;TZID=America/Los_Angeles:20261205T115000
-DTEND;TZID=America/Los_Angeles:20261205T140000
-DTSTAMP:20261205T195000Z
-UID:202530
-DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nOn the outskirts of Wh
- oville\, there lives a green\, revenge-seeking Grinch who plans on ruining
-  the Christmas holiday for all of the citizens of the town.\n\nEstimated s
- tart: 12:15
+ .\n\nEstimated start: 21:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1801,26 +1955,50 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261205T164000
-DTEND;TZID=America/Los_Angeles:20261205T194500
-DTSTAMP:20261206T004000Z
+DTSTART;TZID=America/Los_Angeles:20261205T171000
+DTEND;TZID=America/Los_Angeles:20261205T201500
+DTSTAMP:20261206T011000Z
 UID:202572
-DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
+DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 4\n\nFollows Vithabai Naray
  angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
  humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 17:05
+ tre artists.\n\nSubtitled.\n\nEstimated start: 17:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261205T201000
-DTEND;TZID=America/Los_Angeles:20261205T231500
-DTSTAMP:20261206T041000Z
+DTSTART;TZID=America/Los_Angeles:20261205T210000
+DTEND;TZID=America/Los_Angeles:20261206T000500
+DTSTAMP:20261206T050000Z
 UID:202573
 DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
  angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
  humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 20:35
+ tre artists.\n\nSubtitled.\n\nEstimated start: 21:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:How the Grinch Stole Christmas (2000)
+DTSTART;TZID=America/Los_Angeles:20261205T094000
+DTEND;TZID=America/Los_Angeles:20261205T115000
+DTSTAMP:20261205T174000Z
+UID:202529
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nOn the outskirts of Wh
+ oville\, there lives a green\, revenge-seeking Grinch who plans on ruining
+  the Christmas holiday for all of the citizens of the town.\n\nEstimated s
+ tart: 10:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:How the Grinch Stole Christmas (2000)
+DTSTART;TZID=America/Los_Angeles:20261205T123000
+DTEND;TZID=America/Los_Angeles:20261205T144000
+DTSTAMP:20261205T203000Z
+UID:202530
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nOn the outskirts of Wh
+ oville\, there lives a green\, revenge-seeking Grinch who plans on ruining
+  the Christmas holiday for all of the citizens of the town.\n\nEstimated s
+ tart: 12:55
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1829,11 +2007,11 @@ DTSTART;TZID=America/Los_Angeles:20261205T102000
 DTEND;TZID=America/Los_Angeles:20261205T123500
 DTSTAMP:20261205T182000Z
 UID:202039
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 10:45
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 10:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1842,11 +2020,11 @@ DTSTART;TZID=America/Los_Angeles:20261205T132000
 DTEND;TZID=America/Los_Angeles:20261205T153500
 DTSTAMP:20261205T212000Z
 UID:202038
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 13:45
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 13:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1855,11 +2033,11 @@ DTSTART;TZID=America/Los_Angeles:20261205T161000
 DTEND;TZID=America/Los_Angeles:20261205T182500
 DTSTAMP:20261206T001000Z
 UID:202037
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 16:35
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 16:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1868,24 +2046,128 @@ DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T211500
 DTSTAMP:20261206T030000Z
 UID:202036
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 19:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 19:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261205T214500
-DTEND;TZID=America/Los_Angeles:20261206T000000
-DTSTAMP:20261206T054500Z
+DTSTART;TZID=America/Los_Angeles:20261205T215500
+DTEND;TZID=America/Los_Angeles:20261206T001000
+DTSTAMP:20261206T055500Z
 UID:202035
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 22:10
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 22:20
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261205T105000
+DTEND;TZID=America/Los_Angeles:20261205T134500
+DTSTAMP:20261205T185000Z
+UID:202925
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 11:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261205T182000
+DTEND;TZID=America/Los_Angeles:20261205T211500
+DTSTAMP:20261206T022000Z
+UID:202927
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 18:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261205T215000
+DTEND;TZID=America/Los_Angeles:20261206T004500
+DTSTAMP:20261206T055000Z
+UID:202928
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 22:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261205T125000
+DTEND;TZID=America/Los_Angeles:20261205T161000
+DTSTAMP:20261205T205000Z
+UID:202912
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 13:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261205T202000
+DTEND;TZID=America/Los_Angeles:20261205T234000
+DTSTAMP:20261206T042000Z
+UID:202914
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 20:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261205T131000
+DTEND;TZID=America/Los_Angeles:20261205T164000
+DTSTAMP:20261205T211000Z
+UID:202932
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 13:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261205T170000
+DTEND;TZID=America/Los_Angeles:20261205T203000
+DTSTAMP:20261206T010000Z
+UID:202930
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 17:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261205T205000
+DTEND;TZID=America/Los_Angeles:20261206T002000
+DTSTAMP:20261206T045000Z
+UID:202931
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 21:15
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1903,19 +2185,6 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261205T171000
-DTEND;TZID=America/Los_Angeles:20261205T202000
-DTSTAMP:20261206T011000Z
-UID:202594
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 17:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
 DTSTART;TZID=America/Los_Angeles:20261205T204000
 DTEND;TZID=America/Los_Angeles:20261205T235000
 DTSTAMP:20261206T044000Z
@@ -1925,6 +2194,188 @@ DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
  AR REST IN PEACE is a story of extraordinary courage on the battlefield an
  d the equally powerful battles fought by families back home. At its heart 
  is one man's\n\nSubtitled.\n\nEstimated start: 21:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261205T134000
+DTEND;TZID=America/Los_Angeles:20261205T155000
+DTSTAMP:20261205T214000Z
+UID:202921
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nSubtitled.\n\nEstimated start: 14:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Day (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261205T144500
+DTEND;TZID=America/Los_Angeles:20261205T174000
+DTSTAMP:20261205T224500Z
+UID:202926
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as Spider-Man in a world that do
+ esn't remember him -- and the pressure of seeing his old friends move on w
+ ithout him -- sparks a change in Peter he may not have the power to contro
+ l. But that\n\nSubtitled.\n\nEstimated start: 15:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261206T120000
+DTEND;TZID=America/Los_Angeles:20261206T150500
+DTSTAMP:20261206T200000Z
+UID:202938
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 12:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261206T153000
+DTEND;TZID=America/Los_Angeles:20261206T183500
+DTSTAMP:20261206T233000Z
+UID:202937
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 15:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261206T192000
+DTEND;TZID=America/Los_Angeles:20261206T222500
+DTSTAMP:20261207T032000Z
+UID:202936
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 19:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261206T115000
+DTEND;TZID=America/Los_Angeles:20261206T140000
+DTSTAMP:20261206T195000Z
+UID:202945
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 12:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261206T143000
+DTEND;TZID=America/Los_Angeles:20261206T164000
+DTSTAMP:20261206T223000Z
+UID:202944
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 14:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261206T171000
+DTEND;TZID=America/Los_Angeles:20261206T192000
+DTSTAMP:20261207T011000Z
+UID:202943
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 17:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261206T195000
+DTEND;TZID=America/Los_Angeles:20261206T220000
+DTSTAMP:20261207T035000Z
+UID:202946
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 20:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261206T112000
+DTEND;TZID=America/Los_Angeles:20261206T133500
+DTSTAMP:20261206T192000Z
+UID:202941
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 11:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261206T141000
+DTEND;TZID=America/Los_Angeles:20261206T162500
+DTSTAMP:20261206T221000Z
+UID:202940
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 14:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed (3D)
+DTSTART;TZID=America/Los_Angeles:20261206T194000
+DTEND;TZID=America/Los_Angeles:20261206T215500
+DTSTAMP:20261207T034000Z
+UID:202942
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 20:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261206T114000
+DTEND;TZID=America/Los_Angeles:20261206T150000
+DTSTAMP:20261206T194000Z
+UID:202947
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 11\n\nThirty-four days befo
+ re she's sent to prison\, notorious Silicon Valley founder Elizabeth Holme
+ s invites a skeptical film crew to document her every move. What begins as
+  an intimate portrait of an enigmatic felon becomes a mind-bending three-y
+ ear journey i\n\nEstimated start: 12:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramayana
+DTSTART;TZID=America/Los_Angeles:20261206T191000
+DTEND;TZID=America/Los_Angeles:20261206T225000
+DTSTAMP:20261207T031000Z
+UID:202935
+DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 4\n\nBased on the celebrate
+ d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
+ gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
+  immortal king driven by vengeance\; and the prophecy that binds their \nf
+ ates together. It\n\nSubtitled.\n\nEstimated start: 19:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -1955,19 +2406,6 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Behemoth!
-DTSTART;TZID=America/Los_Angeles:20261206T170000
-DTEND;TZID=America/Los_Angeles:20261206T193500
-DTSTAMP:20261207T010000Z
-UID:202012
-DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
- x Serian (Pedro Pascal)\, returns home to Los Angeles after 20 years on th
- e road.\n\nMusic\, which has been the constant\, all-consuming river of hi
- s life\, begins to carry Alex on an adventure that will change him forever
- .\n\nEstimated start: 17:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Behemoth!
 DTSTART;TZID=America/Los_Angeles:20261206T200000
 DTEND;TZID=America/Los_Angeles:20261206T223500
 DTSTAMP:20261207T040000Z
@@ -1980,42 +2418,16 @@ DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:King of Kings (2025)
-DTSTART;TZID=America/Los_Angeles:20261206T111000
-DTEND;TZID=America/Los_Angeles:20261206T132000
-DTSTAMP:20261206T191000Z
-UID:202536
-DESCRIPTION:Duration: 104 mins (1h44m)\nScreen 7\n\nA father tells his son
-  the greatest story ever told\, and what begins as a bedtime tale becomes 
- a life-changing journey. Through vivid imagination\, the boy walks alongsi
- de Jesus\, witnessing His miracles\, facing His trials\, and understanding
-  His ultimate sa\n\nEstimated start: 11:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:King of Kings (2025)
-DTSTART;TZID=America/Los_Angeles:20261206T135000
-DTEND;TZID=America/Los_Angeles:20261206T160000
-DTSTAMP:20261206T215000Z
-UID:202535
-DESCRIPTION:Duration: 104 mins (1h44m)\nScreen 7\n\nA father tells his son
-  the greatest story ever told\, and what begins as a bedtime tale becomes 
- a life-changing journey. Through vivid imagination\, the boy walks alongsi
- de Jesus\, witnessing His miracles\, facing His trials\, and understanding
-  His ultimate sa\n\nEstimated start: 14:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261206T112000
-DTEND;TZID=America/Los_Angeles:20261206T143000
-DTSTAMP:20261206T192000Z
+DTSTART;TZID=America/Los_Angeles:20261206T111000
+DTEND;TZID=America/Los_Angeles:20261206T142000
+DTSTAMP:20261206T191000Z
 UID:202596
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 1\n\n"The supreme art of wa
+DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 5\n\n"The supreme art of wa
  r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
  AR REST IN PEACE is a story of extraordinary courage on the battlefield an
  d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 11:45
+ is one man's\n\nSubtitled.\n\nEstimated start: 11:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2032,25 +2444,12 @@ DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261206T191000
-DTEND;TZID=America/Los_Angeles:20261206T222000
-DTSTAMP:20261207T031000Z
-UID:202598
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 19:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Violent Night 2 (Open Cap/ Eng Sub)
 DTSTART;TZID=America/Los_Angeles:20261206T113000
 DTEND;TZID=America/Los_Angeles:20261206T134500
 DTSTAMP:20261206T193000Z
 UID:202040
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
  om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
  hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nSub
@@ -2058,15 +2457,146 @@ DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261206T113000
-DTEND;TZID=America/Los_Angeles:20261206T143500
-DTSTAMP:20261206T193000Z
-UID:202575
-DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
- angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
- humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 11:55
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261206T121000
+DTEND;TZID=America/Los_Angeles:20261206T150500
+DTSTAMP:20261206T201000Z
+UID:202949
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 12:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261206T155000
+DTEND;TZID=America/Los_Angeles:20261206T184500
+DTSTAMP:20261206T235000Z
+UID:202950
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 16:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261206T192500
+DTEND;TZID=America/Los_Angeles:20261206T222000
+DTSTAMP:20261207T032500Z
+UID:202951
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 19:50
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261206T122000
+DTEND;TZID=America/Los_Angeles:20261206T154000
+DTSTAMP:20261206T202000Z
+UID:202952
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 12:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261206T193000
+DTEND;TZID=America/Los_Angeles:20261206T225000
+DTSTAMP:20261207T033000Z
+UID:202954
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 19:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:King of Kings (2025)
+DTSTART;TZID=America/Los_Angeles:20261206T123000
+DTEND;TZID=America/Los_Angeles:20261206T144000
+DTSTAMP:20261206T203000Z
+UID:202536
+DESCRIPTION:Duration: 104 mins (1h44m)\nScreen 7\n\nA father tells his son
+  the greatest story ever told\, and what begins as a bedtime tale becomes 
+ a life-changing journey. Through vivid imagination\, the boy walks alongsi
+ de Jesus\, witnessing His miracles\, facing His trials\, and understanding
+  His ultimate sa\n\nEstimated start: 12:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:King of Kings (2025)
+DTSTART;TZID=America/Los_Angeles:20261206T151000
+DTEND;TZID=America/Los_Angeles:20261206T172000
+DTSTAMP:20261206T231000Z
+UID:202535
+DESCRIPTION:Duration: 104 mins (1h44m)\nScreen 7\n\nA father tells his son
+  the greatest story ever told\, and what begins as a bedtime tale becomes 
+ a life-changing journey. Through vivid imagination\, the boy walks alongsi
+ de Jesus\, witnessing His miracles\, facing His trials\, and understanding
+  His ultimate sa\n\nEstimated start: 15:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Royal Ballet: The Nutcracker (2025)
+DTSTART;TZID=America/Los_Angeles:20261206T130000
+DTEND;TZID=America/Los_Angeles:20261206T153500
+DTSTAMP:20261206T210000Z
+UID:201184
+DESCRIPTION:Duration: 130 mins (2h10m)\nScreen 4\n\nThe magician Herr Dros
+ selmeyer is on a quest to save his nephew. Hans-Peter has been transformed
+  into a Nutcracker doll by the wicked Queen of the Mice\; the only way to 
+ break the spell is for the Nutcracker to defeat the Mouse King and find a 
+ girl to love\n\nNo passes.\n\nEstimated start: 13:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261206T142000
+DTEND;TZID=America/Los_Angeles:20261206T163500
+DTSTAMP:20261206T222000Z
+UID:202041
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 14:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261206T172000
+DTEND;TZID=America/Los_Angeles:20261206T193500
+DTSTAMP:20261207T012000Z
+UID:202042
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 17:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=America/Los_Angeles:20261206T201000
+DTEND;TZID=America/Los_Angeles:20261206T222500
+DTSTAMP:20261207T041000Z
+UID:202043
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
+  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 20:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2094,58 +2624,6 @@ DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Royal Ballet: The Nutcracker (2025)
-DTSTART;TZID=America/Los_Angeles:20261206T130000
-DTEND;TZID=America/Los_Angeles:20261206T153500
-DTSTAMP:20261206T210000Z
-UID:201184
-DESCRIPTION:Duration: 130 mins (2h10m)\nScreen 4\n\nThe magician Herr Dros
- selmeyer is on a quest to save his nephew. Hans-Peter has been transformed
-  into a Nutcracker doll by the wicked Queen of the Mice\; the only way to 
- break the spell is for the Nutcracker to defeat the Mouse King and find a 
- girl to love\n\nNo passes.\n\nEstimated start: 13:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261206T141500
-DTEND;TZID=America/Los_Angeles:20261206T163000
-DTSTAMP:20261206T221500Z
-UID:202041
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
-  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 14:40
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261206T171000
-DTEND;TZID=America/Los_Angeles:20261206T192500
-DTSTAMP:20261207T011000Z
-UID:202042
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
-  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 17:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=America/Los_Angeles:20261206T201000
-DTEND;TZID=America/Los_Angeles:20261206T222500
-DTSTAMP:20261207T041000Z
-UID:202043
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
-  his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 20:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Maltese Falcon
 DTSTART;TZID=America/Los_Angeles:20261206T160000
 DTEND;TZID=America/Los_Angeles:20261206T181000
@@ -2159,16 +2637,263 @@ DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 11\n\nAcademy Award winner
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hunger Games Sunrise Reaping (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261206T160000
+DTEND;TZID=America/Los_Angeles:20261206T190500
+DTSTAMP:20261207T000000Z
+UID:202953
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 10\n\nThe Hunger Games: Sun
+ rise on the Reaping will revisit the world of Panem twenty-four years befo
+ re the events of The Hunger Games\, starting on the morning of the reaping
+  of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n
+ \nSubtitled.\n\nEstimated start: 16:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261206T165000
+DTEND;TZID=America/Los_Angeles:20261206T190500
+DTSTAMP:20261207T005000Z
+UID:202939
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nSubtitled.\n\nEstimated start: 17:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Behemoth! (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261206T170000
+DTEND;TZID=America/Los_Angeles:20261206T193500
+DTSTAMP:20261207T010000Z
+UID:202012
+DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
+ x Serian (Pedro Pascal)\, returns home to Los Angeles after 20 years on th
+ e road.\n\nMusic\, which has been the constant\, all-consuming river of hi
+ s life\, begins to carry Alex on an adventure that will change him forever
+ .\n\nSubtitled.\n\nEstimated start: 17:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261206T182000
+DTEND;TZID=America/Los_Angeles:20261206T214000
+DTSTAMP:20261207T022000Z
+UID:202955
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 7\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nSubtitled.\n\nEstimated start: 18:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261206T184000
+DTEND;TZID=America/Los_Angeles:20261206T221000
+DTSTAMP:20261207T024000Z
+UID:202948
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 19:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261207T120000
+DTEND;TZID=America/Los_Angeles:20261207T150500
+DTSTAMP:20261207T200000Z
+UID:202959
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 12:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261207T142000
+DTEND;TZID=America/Los_Angeles:20261207T172500
+DTSTAMP:20261207T222000Z
+UID:202971
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 10\n\nThe Hunger Games: Sun
+ rise on the Reaping will revisit the world of Panem twenty-four years befo
+ re the events of The Hunger Games\, starting on the morning of the reaping
+  of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n
+ \nEstimated start: 14:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261207T153000
+DTEND;TZID=America/Los_Angeles:20261207T183500
+DTSTAMP:20261207T233000Z
+UID:202957
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 15:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261207T192000
+DTEND;TZID=America/Los_Angeles:20261207T222500
+DTSTAMP:20261208T032000Z
+UID:202958
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 19:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261207T120500
+DTEND;TZID=America/Los_Angeles:20261207T141500
+DTSTAMP:20261207T200500Z
+UID:202967
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 12:30
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261207T144500
+DTEND;TZID=America/Los_Angeles:20261207T165500
+DTSTAMP:20261207T224500Z
+UID:202964
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 15:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261207T172500
+DTEND;TZID=America/Los_Angeles:20261207T193500
+DTSTAMP:20261208T012500Z
+UID:202965
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 17:50
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261207T200500
+DTEND;TZID=America/Los_Angeles:20261207T221500
+DTSTAMP:20261208T040500Z
+UID:202966
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 20:30
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261207T145000
+DTEND;TZID=America/Los_Angeles:20261207T170500
+DTSTAMP:20261207T225000Z
+UID:202961
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 15:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261207T173000
+DTEND;TZID=America/Los_Angeles:20261207T194500
+DTSTAMP:20261208T013000Z
+UID:202962
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 17:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed (3D)
+DTSTART;TZID=America/Los_Angeles:20261207T201000
+DTEND;TZID=America/Los_Angeles:20261207T222500
+DTSTAMP:20261208T041000Z
+UID:202963
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 20:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261207T141000
+DTEND;TZID=America/Los_Angeles:20261207T173000
+DTSTAMP:20261207T221000Z
+UID:202974
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 11\n\nThirty-four days befo
+ re she's sent to prison\, notorious Silicon Valley founder Elizabeth Holme
+ s invites a skeptical film crew to document her every move. What begins as
+  an intimate portrait of an enigmatic felon becomes a mind-bending three-y
+ ear journey i\n\nEstimated start: 14:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261207T182000
+DTEND;TZID=America/Los_Angeles:20261207T214000
+DTSTAMP:20261208T022000Z
+UID:202976
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 7\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nEstimated start: 18:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramayana
+DTSTART;TZID=America/Los_Angeles:20261207T143000
+DTEND;TZID=America/Los_Angeles:20261207T181000
+DTSTAMP:20261207T223000Z
+UID:202973
+DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 4\n\nBased on the celebrate
+ d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
+ gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
+  immortal king driven by vengeance\; and the prophecy that binds their \nf
+ ates together. It\n\nSubtitled.\n\nEstimated start: 14:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART;TZID=America/Los_Angeles:20261207T120000
 DTEND;TZID=America/Los_Angeles:20261207T141500
 DTSTAMP:20261207T200000Z
 UID:202044
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 12:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 12:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2177,11 +2902,11 @@ DTSTART;TZID=America/Los_Angeles:20261207T144000
 DTEND;TZID=America/Los_Angeles:20261207T165500
 DTSTAMP:20261207T224000Z
 UID:202045
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 15:05
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 15:05
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2190,11 +2915,11 @@ DTSTART;TZID=America/Los_Angeles:20261207T172000
 DTEND;TZID=America/Los_Angeles:20261207T193500
 DTSTAMP:20261208T012000Z
 UID:202046
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 17:45
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 17:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2203,74 +2928,24 @@ DTSTART;TZID=America/Los_Angeles:20261207T200000
 DTEND;TZID=America/Los_Angeles:20261207T221500
 DTSTAMP:20261208T040000Z
 UID:202047
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 20:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 20:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261207T120500
-DTEND;TZID=America/Los_Angeles:20261207T151500
-DTSTAMP:20261207T200500Z
-UID:202599
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 12:30
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261207T154000
-DTEND;TZID=America/Los_Angeles:20261207T185000
-DTSTAMP:20261207T234000Z
-UID:202600
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 16:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261207T191000
-DTEND;TZID=America/Los_Angeles:20261207T222000
-DTSTAMP:20261208T031000Z
-UID:202601
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 19:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas in Connecticut (1945)
+SUMMARY:Hexed (Subbed)
 DTSTART;TZID=America/Los_Angeles:20261207T121000
-DTEND;TZID=America/Los_Angeles:20261207T142000
+DTEND;TZID=America/Los_Angeles:20261207T142500
 DTSTAMP:20261207T201000Z
-UID:202531
-DESCRIPTION:Duration: 102 mins (1h42m)\nScreen 7\n\nA food writer who has 
- lied about being the perfect housewife must try to cover her deception whe
- n her boss and a returning war hero invite themselves to her home for a tr
- aditional family Christmas.\n\nEstimated start: 12:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas in Connecticut (1945)
-DTSTART;TZID=America/Los_Angeles:20261207T145000
-DTEND;TZID=America/Los_Angeles:20261207T170000
-DTSTAMP:20261207T225000Z
-UID:202532
-DESCRIPTION:Duration: 102 mins (1h42m)\nScreen 7\n\nA food writer who has 
- lied about being the perfect housewife must try to cover her deception whe
- n her boss and a returning war hero invite themselves to her home for a tr
- aditional family Christmas.\n\nEstimated start: 15:15
+UID:202960
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nSubtitled.\n\nEstimated start: 12:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2287,26 +2962,76 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261207T155500
-DTEND;TZID=America/Los_Angeles:20261207T190000
-DTSTAMP:20261207T235500Z
+DTSTART;TZID=America/Los_Angeles:20261207T155000
+DTEND;TZID=America/Los_Angeles:20261207T185500
+DTSTAMP:20261207T235000Z
 UID:202580
 DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
  angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
  humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 16:20
+ tre artists.\n\nSubtitled.\n\nEstimated start: 16:15
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261207T193000
-DTEND;TZID=America/Los_Angeles:20261207T223500
-DTSTAMP:20261208T033000Z
+DTSTART;TZID=America/Los_Angeles:20261207T191000
+DTEND;TZID=America/Los_Angeles:20261207T221500
+DTSTAMP:20261208T031000Z
 UID:202579
 DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
  angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
  humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 19:55
+ tre artists.\n\nSubtitled.\n\nEstimated start: 19:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261207T123000
+DTEND;TZID=America/Los_Angeles:20261207T152500
+DTSTAMP:20261207T203000Z
+UID:202968
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 12:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261207T193000
+DTEND;TZID=America/Los_Angeles:20261207T222500
+DTSTAMP:20261208T033000Z
+UID:202970
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 19:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas in Connecticut (1945)
+DTSTART;TZID=America/Los_Angeles:20261207T124000
+DTEND;TZID=America/Los_Angeles:20261207T145000
+DTSTAMP:20261207T204000Z
+UID:202531
+DESCRIPTION:Duration: 102 mins (1h42m)\nScreen 7\n\nA food writer who has 
+ lied about being the perfect housewife must try to cover her deception whe
+ n her boss and a returning war hero invite themselves to her home for a tr
+ aditional family Christmas.\n\nEstimated start: 13:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas in Connecticut (1945)
+DTSTART;TZID=America/Los_Angeles:20261207T152000
+DTEND;TZID=America/Los_Angeles:20261207T173000
+DTSTAMP:20261207T232000Z
+UID:202532
+DESCRIPTION:Duration: 102 mins (1h42m)\nScreen 7\n\nA food writer who has 
+ lied about being the perfect housewife must try to cover her deception whe
+ n her boss and a returning war hero invite themselves to her home for a tr
+ aditional family Christmas.\n\nEstimated start: 15:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2349,16 +3074,263 @@ DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Day (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261207T161000
+DTEND;TZID=America/Los_Angeles:20261207T190500
+DTSTAMP:20261208T001000Z
+UID:202969
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as Spider-Man in a world that do
+ esn't remember him -- and the pressure of seeing his old friends move on w
+ ithout him -- sparks a change in Peter he may not have the power to contro
+ l. But that\n\nSubtitled.\n\nEstimated start: 16:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTEND;TZID=America/Los_Angeles:20261207T215000
+DTSTAMP:20261208T023000Z
+UID:202972
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 18:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261207T184000
+DTEND;TZID=America/Los_Angeles:20261207T221000
+DTSTAMP:20261208T024000Z
+UID:202975
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 19:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Maatrubhumi: May War Rest in Peace
+DTSTART;TZID=America/Los_Angeles:20261207T185000
+DTEND;TZID=America/Los_Angeles:20261207T220000
+DTSTAMP:20261208T025000Z
+UID:202601
+DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
+ r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
+ AR REST IN PEACE is a story of extraordinary courage on the battlefield an
+ d the equally powerful battles fought by families back home. At its heart 
+ is one man's\n\nSubtitled.\n\nEstimated start: 19:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261208T120000
+DTEND;TZID=America/Los_Angeles:20261208T150500
+DTSTAMP:20261208T200000Z
+UID:202978
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 12:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261208T142000
+DTEND;TZID=America/Los_Angeles:20261208T172500
+DTSTAMP:20261208T222000Z
+UID:202988
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 10\n\nThe Hunger Games: Sun
+ rise on the Reaping will revisit the world of Panem twenty-four years befo
+ re the events of The Hunger Games\, starting on the morning of the reaping
+  of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n
+ \nEstimated start: 14:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261208T153000
+DTEND;TZID=America/Los_Angeles:20261208T183500
+DTSTAMP:20261208T233000Z
+UID:202979
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 15:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261208T192000
+DTEND;TZID=America/Los_Angeles:20261208T222500
+DTSTAMP:20261209T032000Z
+UID:202980
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 1\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 19:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261208T120500
+DTEND;TZID=America/Los_Angeles:20261208T141500
+DTSTAMP:20261208T200500Z
+UID:202986
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 12:30
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261208T144500
+DTEND;TZID=America/Los_Angeles:20261208T165500
+DTSTAMP:20261208T224500Z
+UID:202987
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 15:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261208T172500
+DTEND;TZID=America/Los_Angeles:20261208T193500
+DTSTAMP:20261209T012500Z
+UID:202992
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 17:50
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261208T200500
+DTEND;TZID=America/Los_Angeles:20261208T221500
+DTSTAMP:20261209T040500Z
+UID:202994
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 8\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 20:30
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261208T121000
+DTEND;TZID=America/Los_Angeles:20261208T142500
+DTSTAMP:20261208T201000Z
+UID:202982
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 12:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261208T145000
+DTEND;TZID=America/Los_Angeles:20261208T170500
+DTSTAMP:20261208T225000Z
+UID:202981
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 15:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261208T173000
+DTEND;TZID=America/Los_Angeles:20261208T194500
+DTSTAMP:20261209T013000Z
+UID:202983
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 17:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed (3D)
+DTSTART;TZID=America/Los_Angeles:20261208T201000
+DTEND;TZID=America/Los_Angeles:20261208T222500
+DTSTAMP:20261209T041000Z
+UID:202984
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 20:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261208T141000
+DTEND;TZID=America/Los_Angeles:20261208T173000
+DTSTAMP:20261208T221000Z
+UID:202989
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 11\n\nThirty-four days befo
+ re she's sent to prison\, notorious Silicon Valley founder Elizabeth Holme
+ s invites a skeptical film crew to document her every move. What begins as
+  an intimate portrait of an enigmatic felon becomes a mind-bending three-y
+ ear journey i\n\nEstimated start: 14:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261208T182000
+DTEND;TZID=America/Los_Angeles:20261208T214000
+DTSTAMP:20261209T022000Z
+UID:202977
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 7\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nEstimated start: 18:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramayana
+DTSTART;TZID=America/Los_Angeles:20261208T143000
+DTEND;TZID=America/Los_Angeles:20261208T181000
+DTSTAMP:20261208T223000Z
+UID:202996
+DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 4\n\nBased on the celebrate
+ d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
+ gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
+  immortal king driven by vengeance\; and the prophecy that binds their \nf
+ ates together. It\n\nSubtitled.\n\nEstimated start: 14:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART;TZID=America/Los_Angeles:20261208T120000
 DTEND;TZID=America/Los_Angeles:20261208T141500
 DTSTAMP:20261208T200000Z
 UID:202051
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 2\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 12:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 12:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2367,11 +3339,11 @@ DTSTART;TZID=America/Los_Angeles:20261208T144000
 DTEND;TZID=America/Los_Angeles:20261208T165500
 DTSTAMP:20261208T224000Z
 UID:202050
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 2\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 15:05
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 15:05
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2380,11 +3352,11 @@ DTSTART;TZID=America/Los_Angeles:20261208T172000
 DTEND;TZID=America/Los_Angeles:20261208T193500
 DTSTAMP:20261209T012000Z
 UID:202049
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 2\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 17:45
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 17:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2393,76 +3365,11 @@ DTSTART;TZID=America/Los_Angeles:20261208T200000
 DTEND;TZID=America/Los_Angeles:20261208T221500
 DTSTAMP:20261209T040000Z
 UID:202048
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 2\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 20:25
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261208T120500
-DTEND;TZID=America/Los_Angeles:20261208T151500
-DTSTAMP:20261208T200500Z
-UID:202602
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 12:30
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261208T154000
-DTEND;TZID=America/Los_Angeles:20261208T185000
-DTSTAMP:20261208T234000Z
-UID:202604
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 16:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261208T191000
-DTEND;TZID=America/Los_Angeles:20261208T222000
-DTSTAMP:20261209T031000Z
-UID:202603
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 19:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Grinch (2018)
-DTSTART;TZID=America/Los_Angeles:20261208T121000
-DTEND;TZID=America/Los_Angeles:20261208T140500
-DTSTAMP:20261208T201000Z
-UID:202534
-DESCRIPTION:Duration: 86 mins (1h26m)\nScreen 7\n\nEach year at Christmas 
- they disrupt his tranquil solitude with their increasingly bigger\, bright
- er and louder celebrations.  When the Whos declare they are going to make 
- Christmas three times bigger this year\, the Grinch realizes there is only
-  one way for\n\nEstimated start: 12:35
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Grinch (2018)
-DTSTART;TZID=America/Los_Angeles:20261208T145000
-DTEND;TZID=America/Los_Angeles:20261208T164500
-DTSTAMP:20261208T225000Z
-UID:202533
-DESCRIPTION:Duration: 86 mins (1h26m)\nScreen 7\n\nEach year at Christmas 
- they disrupt his tranquil solitude with their increasingly bigger\, bright
- er and louder celebrations.  When the Whos declare they are going to make 
- Christmas three times bigger this year\, the Grinch realizes there is only
-  one way for\n\nEstimated start: 15:15
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 20:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2479,39 +3386,78 @@ LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261208T155500
-DTEND;TZID=America/Los_Angeles:20261208T190000
-DTSTAMP:20261208T235500Z
+DTSTART;TZID=America/Los_Angeles:20261208T155000
+DTEND;TZID=America/Los_Angeles:20261208T185500
+DTSTAMP:20261208T235000Z
 UID:202582
 DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
  angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
  humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 16:20
+ tre artists.\n\nSubtitled.\n\nEstimated start: 16:15
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261208T193000
-DTEND;TZID=America/Los_Angeles:20261208T223500
-DTSTAMP:20261209T033000Z
+DTSTART;TZID=America/Los_Angeles:20261208T191000
+DTEND;TZID=America/Los_Angeles:20261208T221500
+DTSTAMP:20261209T031000Z
 UID:202581
 DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
  angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
  humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 19:55
+ tre artists.\n\nSubtitled.\n\nEstimated start: 19:35
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Behemoth!
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261208T123000
+DTEND;TZID=America/Los_Angeles:20261208T152500
+DTSTAMP:20261208T203000Z
+UID:202985
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 12:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261208T161000
+DTEND;TZID=America/Los_Angeles:20261208T190500
+DTSTAMP:20261209T001000Z
+UID:202993
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 16:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261208T193000
+DTEND;TZID=America/Los_Angeles:20261208T222500
+DTSTAMP:20261209T033000Z
+UID:202995
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 9\n\nIt's a BRAND NEW DAY f
+ or Peter Parker. Fighting crime full-time as \nSpider-Man in a world that 
+ doesn't remember him -- and the \npressure of seeing his old friends move 
+ on without him -- sparks a \nchange in Peter he may not have the power to 
+ control. But t\n\nEstimated start: 19:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Behemoth! (Subbed)
 DTSTART;TZID=America/Los_Angeles:20261208T130000
 DTEND;TZID=America/Los_Angeles:20261208T153500
 DTSTAMP:20261208T210000Z
 UID:202017
-DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
+DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 6\n\nA gifted cellist\, Ale
  x Serian (Pedro Pascal)\, returns home to Los Angeles after 20 years on th
  e road.\n\nMusic\, which has been the constant\, all-consuming river of hi
  s life\, begins to carry Alex on an adventure that will change him forever
- .\n\nEstimated start: 13:25
+ .\n\nSubtitled.\n\nEstimated start: 13:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2520,7 +3466,7 @@ DTSTART;TZID=America/Los_Angeles:20261208T160000
 DTEND;TZID=America/Los_Angeles:20261208T183500
 DTSTAMP:20261209T000000Z
 UID:202018
-DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
+DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 6\n\nA gifted cellist\, Ale
  x Serian (Pedro Pascal)\, returns home to Los Angeles after 20 years on th
  e road.\n\nMusic\, which has been the constant\, all-consuming river of hi
  s life\, begins to carry Alex on an adventure that will change him forever
@@ -2533,11 +3479,232 @@ DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T213500
 DTSTAMP:20261209T030000Z
 UID:202019
-DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
+DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 6\n\nA gifted cellist\, Ale
  x Serian (Pedro Pascal)\, returns home to Los Angeles after 20 years on th
  e road.\n\nMusic\, which has been the constant\, all-consuming river of hi
  s life\, begins to carry Alex on an adventure that will change him forever
  .\n\nEstimated start: 19:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T215000
+DTSTAMP:20261209T023000Z
+UID:202991
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 18:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261208T184000
+DTEND;TZID=America/Los_Angeles:20261208T221000
+DTSTAMP:20261209T024000Z
+UID:202990
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 11\n\nA small-town boy chas
+ ing big dreams in Mumbai turns tradition on its head when he moves into hi
+ s wife's home along with his entire family - forcing two clashing househol
+ ds to learn what true love\, respect actually is. Yeh Prem Mol Liya is set
+  to release i\n\nSubtitled.\n\nEstimated start: 19:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Maatrubhumi: May War Rest in Peace
+DTSTART;TZID=America/Los_Angeles:20261208T185000
+DTEND;TZID=America/Los_Angeles:20261208T220000
+DTSTAMP:20261209T025000Z
+UID:202603
+DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
+ r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
+ AR REST IN PEACE is a story of extraordinary courage on the battlefield an
+ d the equally powerful battles fought by families back home. At its heart 
+ is one man's\n\nSubtitled.\n\nEstimated start: 19:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261209T120000
+DTEND;TZID=America/Los_Angeles:20261209T150500
+DTSTAMP:20261209T200000Z
+UID:203000
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 5\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 12:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261209T142000
+DTEND;TZID=America/Los_Angeles:20261209T172500
+DTSTAMP:20261209T222000Z
+UID:203011
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 10\n\nThe Hunger Games: Sun
+ rise on the Reaping will revisit the world of Panem twenty-four years befo
+ re the events of The Hunger Games\, starting on the morning of the reaping
+  of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n
+ \nEstimated start: 14:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261209T153000
+DTEND;TZID=America/Los_Angeles:20261209T183500
+DTSTAMP:20261209T233000Z
+UID:202999
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 5\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 15:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+DTSTART;TZID=America/Los_Angeles:20261209T192000
+DTEND;TZID=America/Los_Angeles:20261209T222500
+DTSTAMP:20261210T032000Z
+UID:202998
+DESCRIPTION:Duration: 158 mins (2h38m)\nScreen 5\n\nThe Hunger Games: Sunr
+ ise on the Reaping will revisit the world of Panem twenty-four years befor
+ e the events of The Hunger Games\, starting on the morning of the reaping 
+ of the Fiftieth Hunger Games\, also known as the Second Quarter Quell.\n\n
+ Estimated start: 19:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261209T120500
+DTEND;TZID=America/Los_Angeles:20261209T141500
+DTSTAMP:20261209T200500Z
+UID:203009
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 12:30
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261209T144500
+DTEND;TZID=America/Los_Angeles:20261209T165500
+DTSTAMP:20261209T224500Z
+UID:203008
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 15:10
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law
+DTSTART;TZID=America/Los_Angeles:20261209T172500
+DTEND;TZID=America/Los_Angeles:20261209T193500
+DTSTAMP:20261210T012500Z
+UID:203007
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nEstimated start: 17:50
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261209T121000
+DTEND;TZID=America/Los_Angeles:20261209T142500
+DTSTAMP:20261209T201000Z
+UID:203003
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 12:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261209T145000
+DTEND;TZID=America/Los_Angeles:20261209T170500
+DTSTAMP:20261209T225000Z
+UID:203004
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 15:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed
+DTSTART;TZID=America/Los_Angeles:20261209T173000
+DTEND;TZID=America/Los_Angeles:20261209T194500
+DTSTAMP:20261210T013000Z
+UID:203002
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 17:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hexed (3D)
+DTSTART;TZID=America/Los_Angeles:20261209T201000
+DTEND;TZID=America/Los_Angeles:20261209T222500
+DTSTAMP:20261210T041000Z
+UID:203001
+DESCRIPTION:Duration: 109 mins (1h49m)\nScreen 3\n\nIn Walt Disney Animati
+ on Studios' all-new magical coming-of-age saga\, "Hexed\," an impulsive an
+ d unconventional teenage girl named Billie discovers secret magical abilit
+ ies which\, once unleashed\, hurtle her into a spectacle-filled journey ou
+ t of suburbia a\n\nEstimated start: 20:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261209T141000
+DTEND;TZID=America/Los_Angeles:20261209T173000
+DTSTAMP:20261209T221000Z
+UID:203014
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 9\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nEstimated start: 14:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything
+DTSTART;TZID=America/Los_Angeles:20261209T182000
+DTEND;TZID=America/Los_Angeles:20261209T214000
+DTSTAMP:20261210T022000Z
+UID:203005
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 8\n\nThirty-four days befor
+ e she's sent to prison\, notorious Silicon Valley founder Elizabeth Holmes
+  invites a skeptical film crew to document her every move. What begins as 
+ an intimate portrait of an enigmatic felon becomes a mind-bending three-ye
+ ar journey i\n\nEstimated start: 18:45
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramayana
+DTSTART;TZID=America/Los_Angeles:20261209T143000
+DTEND;TZID=America/Los_Angeles:20261209T181000
+DTSTAMP:20261209T223000Z
+UID:202997
+DESCRIPTION:Duration: 195 mins (3h15m)\nScreen 4\n\nBased on the celebrate
+ d ancient epic known to billions\, Namit Malhotra's Ramayana: Rise of a Le
+ gend tells the \nstory of Rama\, a prince bound by sacrifice\; Ravana\, an
+  immortal king driven by vengeance\; and the prophecy that binds their \nf
+ ates together. It\n\nSubtitled.\n\nEstimated start: 14:55
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2546,11 +3713,11 @@ DTSTART;TZID=America/Los_Angeles:20261209T120000
 DTEND;TZID=America/Los_Angeles:20261209T141500
 DTSTAMP:20261209T200000Z
 UID:202055
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 12:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 12:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2559,11 +3726,11 @@ DTSTART;TZID=America/Los_Angeles:20261209T144000
 DTEND;TZID=America/Los_Angeles:20261209T165500
 DTSTAMP:20261209T224000Z
 UID:202054
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 15:05
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 15:05
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2572,110 +3739,35 @@ DTSTART;TZID=America/Los_Angeles:20261209T172000
 DTEND;TZID=America/Los_Angeles:20261209T193500
 DTSTAMP:20261210T012000Z
 UID:202053
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 17:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261209T120500
-DTEND;TZID=America/Los_Angeles:20261209T151500
-DTSTAMP:20261209T200500Z
-UID:202605
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 12:30
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261209T154000
-DTEND;TZID=America/Los_Angeles:20261209T185000
-DTSTAMP:20261209T234000Z
-UID:202607
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 16:05
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi: May War Rest in Peace
-DTSTART;TZID=America/Los_Angeles:20261209T191000
-DTEND;TZID=America/Los_Angeles:20261209T222000
-DTSTAMP:20261210T031000Z
-UID:202606
-DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
- r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
- AR REST IN PEACE is a story of extraordinary courage on the battlefield an
- d the equally powerful battles fought by families back home. At its heart 
- is one man's\n\nSubtitled.\n\nEstimated start: 19:35
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 17:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Polar Express (2004)
-DTSTART;TZID=America/Los_Angeles:20261209T121000
-DTEND;TZID=America/Los_Angeles:20261209T141500
-DTSTAMP:20261209T201000Z
+DTSTART;TZID=America/Los_Angeles:20261209T124000
+DTEND;TZID=America/Los_Angeles:20261209T144500
+DTSTAMP:20261209T204000Z
 UID:202537
 DESCRIPTION:Duration: 100 mins (1h40m)\nScreen 8\n\nA young boy embarks on
   a magical adventure to the North Pole on the Polar Express. During his ad
  venture he learns about friendship\, bravery\, and the spirit of Christmas
- .\n\nEstimated start: 12:35
+ .\n\nEstimated start: 13:05
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Polar Express (2004)
-DTSTART;TZID=America/Los_Angeles:20261209T145000
-DTEND;TZID=America/Los_Angeles:20261209T165500
-DTSTAMP:20261209T225000Z
+DTSTART;TZID=America/Los_Angeles:20261209T152000
+DTEND;TZID=America/Los_Angeles:20261209T172500
+DTSTAMP:20261209T232000Z
 UID:202538
 DESCRIPTION:Duration: 100 mins (1h40m)\nScreen 8\n\nA young boy embarks on
   a magical adventure to the North Pole on the Polar Express. During his ad
  venture he learns about friendship\, bravery\, and the spirit of Christmas
- .\n\nEstimated start: 15:15
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261209T122000
-DTEND;TZID=America/Los_Angeles:20261209T152500
-DTSTAMP:20261209T202000Z
-UID:202586
-DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
- angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
- humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 12:45
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261209T155500
-DTEND;TZID=America/Los_Angeles:20261209T190000
-DTSTAMP:20261209T235500Z
-UID:202585
-DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
- angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
- humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 16:20
-LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eetha
-DTSTART;TZID=America/Los_Angeles:20261209T193000
-DTEND;TZID=America/Los_Angeles:20261209T223500
-DTSTAMP:20261210T033000Z
-UID:202584
-DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 5\n\nFollows Vithabai Naray
- angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
- humble beginnings to become one of Maharashtra's most celebrated folk thea
- tre artists.\n\nSubtitled.\n\nEstimated start: 19:55
+ .\n\nEstimated start: 15:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2731,6 +3823,19 @@ DESCRIPTION:Duration: 127 mins (2h07m)\nScreen 2\n\nA gifted cellist\, Ale
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Spider-Man: "Brand New" Brand New Day
+DTSTART;TZID=America/Los_Angeles:20261209T140000
+DTEND;TZID=America/Los_Angeles:20261209T165500
+DTSTAMP:20261209T220000Z
+UID:203010
+DESCRIPTION:Duration: 150 mins (2h30m)\nScreen 11\n\nIt's a BRAND NEW DAY 
+ for Peter Parker. Fighting crime full-time as \nSpider-Man in a world that
+  doesn't remember him -- and the \npressure of seeing his old friends move
+  on without him -- sparks a \nchange in Peter he may not have the power to
+  control. But t\n\nEstimated start: 14:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Maltese Falcon
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T204000
@@ -2744,16 +3849,80 @@ DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 11\n\nAcademy Award winner
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Vrushakarma
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T215000
+DTSTAMP:20261210T023000Z
+UID:203012
+DESCRIPTION:Duration: 175 mins (2h55m)\nScreen 10\n\nIn a desperate quest 
+ to decode ancient cave carvings\, a treasure hunter hungry for untold rich
+ es\, an obsessed archaeologist\, and a devoted history student race agains
+ t time to unravel a prophecy tied to royal lineage and the impending apoca
+ lypse\, confront\n\nSubtitled.\n\nEstimated start: 18:55
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yeh Prem Mol Liya
+DTSTART;TZID=America/Los_Angeles:20261209T184000
+DTEND;TZID=America/Los_Angeles:20261209T221000
+DTSTAMP:20261210T024000Z
+UID:203013
+DESCRIPTION:Duration: 183 mins (3h03m)\nScreen 9\n\nA small-town boy chasi
+ ng big dreams in Mumbai turns tradition on its head when he moves into his
+  wife's home along with his entire family - forcing two clashing household
+ s to learn what true love\, respect actually is. Yeh Prem Mol Liya is set 
+ to release i\n\nSubtitled.\n\nEstimated start: 19:05
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Maatrubhumi: May War Rest in Peace
+DTSTART;TZID=America/Los_Angeles:20261209T185000
+DTEND;TZID=America/Los_Angeles:20261209T220000
+DTSTAMP:20261210T025000Z
+UID:202606
+DESCRIPTION:Duration: 164 mins (2h44m)\nScreen 4\n\n"The supreme art of wa
+ r is to subdue the enemy without fighting."  Sun Tzu\n\nMAATRUBHUMI: MAY W
+ AR REST IN PEACE is a story of extraordinary courage on the battlefield an
+ d the equally powerful battles fought by families back home. At its heart 
+ is one man's\n\nSubtitled.\n\nEstimated start: 19:15
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eetha
+DTSTART;TZID=America/Los_Angeles:20261209T191000
+DTEND;TZID=America/Los_Angeles:20261209T221500
+DTSTAMP:20261210T031000Z
+UID:202584
+DESCRIPTION:Duration: 160 mins (2h40m)\nScreen 1\n\nFollows Vithabai Naray
+ angaonkar\, a renowned Marathi Tamasha and Lavani performer who rose from 
+ humble beginnings to become one of Maharashtra's most celebrated folk thea
+ tre artists.\n\nSubtitled.\n\nEstimated start: 19:35
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Violent Night 2 (Open Cap/ Eng Sub)
 DTSTART;TZID=America/Los_Angeles:20261209T200000
 DTEND;TZID=America/Los_Angeles:20261209T221500
 DTSTAMP:20261210T040000Z
 UID:202052
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
  om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
  hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nSub
  titled.\n\nEstimated start: 20:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Focker-in-Law (Subbed)
+DTSTART;TZID=America/Los_Angeles:20261209T200500
+DTEND;TZID=America/Los_Angeles:20261209T221500
+DTSTAMP:20261210T040500Z
+UID:203006
+DESCRIPTION:Duration: 105 mins (1h45m)\nScreen 7\n\nThis November\, comedy
+  icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Ni
+ ro reunite\, joined by Grammy winner and Oscar® nominee Ariana Grande\, i
+ n Focker-In-Law\, a new chapter in the blockbuster Meet the Parents franch
+ ise.\n\nWritten and\n\nSubtitled.\n\nEstimated start: 20:30
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2838,11 +4007,11 @@ DTSTART;TZID=America/Los_Angeles:20261210T130000
 DTEND;TZID=America/Los_Angeles:20261210T151500
 DTSTAMP:20261210T210000Z
 UID:202056
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 13:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 13:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2851,11 +4020,11 @@ DTSTART;TZID=America/Los_Angeles:20261210T154000
 DTEND;TZID=America/Los_Angeles:20261210T175500
 DTSTAMP:20261210T234000Z
 UID:202057
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 16:05
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 16:05
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2864,11 +4033,11 @@ DTSTART;TZID=America/Los_Angeles:20261210T182000
 DTEND;TZID=America/Los_Angeles:20261210T203500
 DTSTAMP:20261211T022000Z
 UID:202058
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 18:45
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 18:45
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -2877,11 +4046,11 @@ DTSTART;TZID=America/Los_Angeles:20261210T210000
 DTEND;TZID=America/Los_Angeles:20261210T231500
 DTSTAMP:20261211T050000Z
 UID:202059
-DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 3\n\nDavid Harbour reprises
+DESCRIPTION:Duration: 110 mins (1h50m)\nScreen 6\n\nDavid Harbour reprises
   his role as Santa Claus in a propulsive new chapter in yuletide mayhem fr
- om 87North\, as not -so-jolly Saint Nick suits up again to take on a ruthl
- ess gangster terrorizing the merchants of the Silver Bell Mall.\n\nEstimat
- ed start: 21:25
+ om 87North\, \nas not -so-jolly Saint Nick suits up again to take on a rut
+ hless gangster terrorizing the merchants of the Silver \nBell Mall.\n\nEst
+ imated start: 21:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 BEGIN:VEVENT
@@ -7010,6 +8179,16 @@ DTSTAMP:20270520T020000Z
 UID:201187
 DESCRIPTION:Duration: 205 mins (3h25m)\nScreen 4\n\n\n\nNo passes.\n\nEsti
  mated start: 19:25
+LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Royal Ballet: Swan Lake (2027)
+DTSTART;TZID=America/Los_Angeles:20270523T130000
+DTEND;TZID=America/Los_Angeles:20270523T165000
+DTSTAMP:20270523T200000Z
+UID:201188
+DESCRIPTION:Duration: 205 mins (3h25m)\nScreen 4\n\n\n\nNo passes.\n\nEsti
+ mated start: 13:25
 LOCATION:Regal Bella Bottega\, 8890 NE 161st Avenue\, Redmond\, WA 98052
 END:VEVENT
 END:VCALENDAR
